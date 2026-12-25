@@ -37,8 +37,8 @@ If you have any suggestions or want to discuss any of the books, hit me up on IG
 **Call Me by Your Name** by André Aciman
 > _The novel behind the film I watched in 2023. A sudden, powerful romance between an adolescent boy and a summer guest at his parents' mansion on the Italian Riviera._
 
-**Slow Falling**
-> _TBD_
+**Slow Falling** by Ali Ibrahim-Hirji
+> _A poetry collection about love, heartbreak, and masculinity — a romantic journey and the lessons learned along the way, from the creator behind @slow__falling._
 
 **Modern Romance** by Aziz Ansari
 > _An investigation into how dating and relationships have changed in the age of phones, texting, and endless choice._
