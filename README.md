@@ -12,6 +12,7 @@ My goals:
 If you have any suggestions or want to discuss any of the books, hit me up on IG, [@jcdythatsme](https://www.instagram.com/jcdythatsme/)!
 
 * [Ongoing](#ongoing)
+* [Completed - 2026](#2026)
 * [Completed - 2023](#2023)
 * [Completed - 2022](#2022)
 * [Completed - 2021](#2021)
@@ -27,6 +28,20 @@ If you have any suggestions or want to discuss any of the books, hit me up on IG
 **[Harry Potter and the Goblet of Fire](https://www.amazon.com/Harry-Potter-Goblet-Fire-Book/dp/0439139597)** by JK Rowling
 > _Book 4 of 7._
 
+
+
+# 2026
+**The Will of the Many** by James Islington
+> _Book 1 of the Hierarchy series. A young fugitive infiltrates the elite Catenan Academy in a republic where people's Will is leeched upward to those above them._
+
+**Call Me by Your Name** by André Aciman
+> _The novel behind the film I watched in 2023. A sudden, powerful romance between an adolescent boy and a summer guest at his parents' mansion on the Italian Riviera._
+
+**Slow Falling**
+> _TBD_
+
+**Modern Romance** by Aziz Ansari
+> _An investigation into how dating and relationships have changed in the age of phones, texting, and endless choice._
 
 # 2023
 **[Atomic Habits](https://www.amazon.com/Atomic-Habits-Proven-Build-Break/dp/0735211299)** by James Clear
